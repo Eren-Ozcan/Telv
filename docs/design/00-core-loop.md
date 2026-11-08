@@ -49,7 +49,7 @@ Customer 1 → [market] → Customer 2 → [market] → ... → Customer 8
 → End-of-Day Summary → Next Day
 ```
 
-- A day has 8-10 ordinary customers + 1 Headman.
+- A day has 8 ordinary customers + 1 Headman (`CustomerEconomy.RegularCustomerCount`).
 - Difficulty rises within the day: customer thresholds increase with order.
 - If the Headman is not beaten, the day is lost (the roguelike death condition — the run ends).
 

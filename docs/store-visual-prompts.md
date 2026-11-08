@@ -67,9 +67,9 @@ the full square, edge to edge. No text, no additional ornamentation.
 
 ## 2. Feature graphic (1024×500, Play Store banner)
 
-Text (the game name "TELVE") should not be baked into the image by the AI —
+Text (the game name "Telv") should not be baked into the image by the AI —
 generation models usually mangle plain text. Generate the image without text and
-add the "TELVE" wordmark afterwards (in Figma/Photoshop) as a separate layer;
+add the "Telv" wordmark afterwards (in Figma/Photoshop) as a separate layer;
 for that reason, ask for a composition that leaves a relatively plain/dark area
 on the left half (or at the top).
 

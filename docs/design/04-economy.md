@@ -81,8 +81,9 @@ Headman, excluding bonuses):
   too.)
 - How does the Headman's special mechanic ("doesn't believe in bad fortunes" —
   negative combos are penalized, ROADMAP.md Phase 2) reflect on the economy?
-  For now it is only represented by the threshold multiplier (×1.5); the
-  special mechanic will be added in Phase 2.
+  Besides the threshold multiplier (×1.5), the special mechanic is in the code:
+  the Headman profile sets `punishesNegativeCombos` (`CustomerProfile.Muhtar()`),
+  which `ScoreCalculator` applies. Its effect on the economy is not measured yet.
 - How does the rewarded ad "second chance" (ROADMAP.md Phase 4) affect the
   economy? Probably a one-time threshold pardon on a lost day — that is outside
   the scope of this draft and will be designed in Phase 4.
