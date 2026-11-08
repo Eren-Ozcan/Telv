@@ -1,5 +1,12 @@
 # Telv
 
+## Vision (summary; full text in docs/VISION.md)
+Pillars, in priority order: 1) The cup feels alive (atmosphere) 2) One more hand (combo discovery) 3) Reading is storytelling 4) Fair and calm
+Never: selling power (cosmetic IAP only); more than 2 ad spots; growing MVP scope for speed; children's categories.
+Read docs/VISION.md before designing a new feature or a pillar-related change.
+Stop and ask the user when a task conflicts with a firm item or the Never list.
+Never edit VISION.md without the user's approval; update this summary in the same step.
+
 ## Store / Marketing Visuals
 
 Pictures repo folder: `C:\Projects\pictures\Telv\`.
